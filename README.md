@@ -31,6 +31,12 @@
 
 DeepSeek Harness встановлено, провайдер — OpenRouter (OpenAI-сумісний API, `https://openrouter.ai/api/v1`), модель — `openrouter/free`. Авторизація GitHub — через GitHub CLI.
 
-Скриншоти: папка `screenshots/`.
+**1. Модель відповідає, агент просить дозвіл на клонування репозиторію:**
+
+![Відповідь моделі](screenshots/1-model-reply-and-clone-approval.png)
+
+**2. Агент клонував цей репозиторій, прочитав README.md і пояснив призначення проєкту:**
+
+![Робота з GitHub](screenshots/2-github-readme-explained.png)
 
 > Ключі API та токени в репозиторій не потрапляють.

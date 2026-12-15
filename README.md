@@ -6,6 +6,10 @@
 
 Новорічний поп-трек «Мандариновий Новий рік», згенерований в Suno.
 
+🎧 **Послухати:**
+- [Версія 1 (2:12)](https://suno.com/song/0c021193-832f-4859-b9ed-7af0b2ffd173)
+- [Версія 2 (2:39)](https://suno.com/song/ea023750-88e5-49aa-b8ec-16f9aa293431)
+
 - Текст, жанр, настрій і промпт стилю: [track/lyrics.md](track/lyrics.md)
 - Стиль: `upbeat Russian New Year pop, festive, happy, sleigh bells, bright synths, claps, catchy chorus, female vocal, 120 bpm, major key`
 
